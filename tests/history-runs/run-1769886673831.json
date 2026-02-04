@@ -1,0 +1,290 @@
+{
+  "runId": "run-1769886673831",
+  "timestamp": "2026-01-31T19:11:13.831Z",
+  "tests": {
+    "setup/auth.setup.ts::authenticate as standard user": {
+      "testId": "setup/auth.setup.ts::authenticate as standard user",
+      "title": "authenticate as standard user",
+      "file": "setup/auth.setup.ts",
+      "status": "passed",
+      "duration": 2156,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 916,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Create context",
+          "duration": 514,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 247,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 543,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"standard_user\" locator('[data-test=\"username\"]')",
+          "duration": 29,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"secret_sauce\" locator('[data-test=\"password\"]')",
+          "duration": 13,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('[data-test=\"login-button\"]')",
+          "duration": 59,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 577,
+          "category": "pw:api"
+        },
+        {
+          "title": "Get storage state",
+          "duration": 4,
+          "category": "pw:api"
+        }
+      ]
+    },
+    "auth/authenticated-shopping.spec.ts::should access inventory page when logged in": {
+      "testId": "auth/authenticated-shopping.spec.ts::should access inventory page when logged in",
+      "title": "should access inventory page when logged in",
+      "file": "auth/authenticated-shopping.spec.ts",
+      "status": "failed",
+      "duration": 6253,
+      "retry": 2,
+      "error": "Error: Timed out 5000ms waiting for expect(locator).toHaveText(expected)\n\nLocator: locator('.title')\nExpected string: \"Product\"\nReceived string: \"Products\"\nCall log:\n  - Expect \"toHaveText\" with timeout 5000ms\n  - waiting for locator('.title')\n    9 × locator resolved to <span class=\"title\" data-test=\"title\">Products</span>\n      - unexpected value \"Products\"\n\n    at /Users/Rishi/playwright-learning/tests/auth/authenticated-shopping.spec.ts:18:42",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 183,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 419,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 163,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/inventory.html\"",
+          "duration": 500,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Screenshot",
+          "duration": 99,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "/Users/Rishi/playwright-learning/test-results/auth-authenticated-shoppin-8bf05-ventory-page-when-logged-in-webkit-retry2/video.webm"
+        ],
+        "traces": []
+      }
+    },
+    "auth/authenticated-shopping.spec.ts::should add single product to cart": {
+      "testId": "auth/authenticated-shopping.spec.ts::should add single product to cart",
+      "title": "should add single product to cart",
+      "file": "auth/authenticated-shopping.spec.ts",
+      "status": "passed",
+      "duration": 1241,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 186,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 416,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 156,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/inventory.html\"",
+          "duration": 520,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]')",
+          "duration": 45,
+          "category": "pw:api"
+        }
+      ]
+    },
+    "auth/authenticated-shopping.spec.ts::should add multiple products to cart": {
+      "testId": "auth/authenticated-shopping.spec.ts::should add multiple products to cart",
+      "title": "should add multiple products to cart",
+      "file": "auth/authenticated-shopping.spec.ts",
+      "status": "passed",
+      "duration": 1126,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 197,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 146,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/inventory.html\"",
+          "duration": 576,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]')",
+          "duration": 44,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('[data-test=\"add-to-cart-sauce-labs-bike-light\"]')",
+          "duration": 31,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('[data-test=\"add-to-cart-sauce-labs-bolt-t-shirt\"]')",
+          "duration": 37,
+          "category": "pw:api"
+        }
+      ]
+    },
+    "auth/authenticated-shopping.spec.ts::should complete full purchase workflow": {
+      "testId": "auth/authenticated-shopping.spec.ts::should complete full purchase workflow",
+      "title": "should complete full purchase workflow",
+      "file": "auth/authenticated-shopping.spec.ts",
+      "status": "passed",
+      "duration": 1194,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 180,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 148,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/inventory.html\"",
+          "duration": 538,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]')",
+          "duration": 47,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('.shopping_cart_link')",
+          "duration": 40,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('[data-test=\"checkout\"]')",
+          "duration": 41,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"John\" locator('[data-test=\"firstName\"]')",
+          "duration": 21,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Doe\" locator('[data-test=\"lastName\"]')",
+          "duration": 7,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"12345\" locator('[data-test=\"postalCode\"]')",
+          "duration": 6,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('[data-test=\"continue\"]')",
+          "duration": 45,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('[data-test=\"finish\"]')",
+          "duration": 41,
+          "category": "pw:api"
+        }
+      ]
+    },
+    "auth/authenticated-shopping.spec.ts::should handle logout properly": {
+      "testId": "auth/authenticated-shopping.spec.ts::should handle logout properly",
+      "title": "should handle logout properly",
+      "file": "auth/authenticated-shopping.spec.ts",
+      "status": "passed",
+      "duration": 1809,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 176,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 143,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/inventory.html\"",
+          "duration": 491,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#react-burger-menu-btn')",
+          "duration": 20,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#logout_sidebar_link')",
+          "duration": 881,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Wait for load state \"load\"",
+          "duration": 1,
+          "category": "pw:api"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "runs": [
+    {
+      "runId": "run-1769886019217",
+      "timestamp": "2026-01-31T19:00:19.217Z"
+    },
+    {
+      "runId": "run-1769886304067",
+      "timestamp": "2026-01-31T19:05:04.067Z"
+    },
+    {
+      "runId": "run-1769886673831",
+      "timestamp": "2026-01-31T19:11:13.831Z"
+    },
+    {
+      "runId": "run-1769886913627",
+      "timestamp": "2026-01-31T19:15:13.627Z"
+    },
+    {
+      "runId": "run-1769887623861",
+      "timestamp": "2026-01-31T19:27:03.861Z"
+    },
+    {
+      "runId": "run-1769887760545",
+      "timestamp": "2026-01-31T19:29:20.545Z"
+    },
+    {
+      "runId": "run-1769888031918",
+      "timestamp": "2026-01-31T19:33:51.918Z"
+    },
+    {
+      "runId": "run-1769888190273",
+      "timestamp": "2026-01-31T19:36:30.273Z"
+    },
+    {
+      "runId": "run-1770131991370",
+      "timestamp": "2026-02-03T15:19:51.370Z"
+    },
+    {
+      "runId": "run-1770132102838",
+      "timestamp": "2026-02-03T15:21:42.838Z"
+    }
+  ],
+  "tests": {
+    "auth/authenticated-shopping.spec.ts::should add multiple products to cart": [
+      {
+        "passed": true,
+        "duration": 1138,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1062,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 812,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1088,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 968,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1110,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 882,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1108,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 952,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 939,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "setup/auth.setup.ts::authenticate as standard user": [
+      {
+        "passed": true,
+        "duration": 4824,
+        "timestamp": "2026-01-31T19:00:50.772Z",
+        "runId": "run-1769886019217",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2349,
+        "timestamp": "2026-01-31T19:05:38.507Z",
+        "runId": "run-1769886304067",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2156,
+        "timestamp": "2026-01-31T19:12:54.190Z",
+        "runId": "run-1769886673831",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2408,
+        "timestamp": "2026-01-31T19:15:49.241Z",
+        "runId": "run-1769886913627",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2059,
+        "timestamp": "2026-01-31T19:27:39.289Z",
+        "runId": "run-1769887623861",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2014,
+        "timestamp": "2026-01-31T19:29:55.096Z",
+        "runId": "run-1769887760545",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 4632,
+        "timestamp": "2026-01-31T19:34:42.998Z",
+        "runId": "run-1769888031918",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2257,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 7708,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2193,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "auth/authenticated-shopping.spec.ts::should add single product to cart": [
+      {
+        "passed": true,
+        "duration": 1048,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1156,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 937,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1158,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 914,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 896,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 803,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1148,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 888,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 820,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "auth/authenticated-shopping.spec.ts::should access inventory page when logged in": [
+      {
+        "passed": true,
+        "duration": 1551,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1235,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1058,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2055,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1596,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1131,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 984,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1879,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1357,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1089,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "auth/authenticated-shopping.spec.ts::should complete full purchase workflow": [
+      {
+        "passed": true,
+        "duration": 1158,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1092,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 921,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1251,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1134,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 964,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 976,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1297,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1232,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2202,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "auth/authenticated-shopping.spec.ts::should handle logout properly": [
+      {
+        "passed": true,
+        "duration": 2012,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2167,
+        "timestamp": "2026-01-31T19:37:05.926Z",
+        "runId": "run-1769888190273",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1755,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2015,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1710,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1734,
+        "timestamp": "2026-02-03T15:20:32.430Z",
+        "runId": "run-1770131991370",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1765,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2030,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 1709,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 2289,
+        "timestamp": "2026-02-03T15:22:17.637Z",
+        "runId": "run-1770132102838",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1769886019217",
+      "timestamp": "2026-01-31T19:00:19.217Z",
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 31554,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1769886304067",
+      "timestamp": "2026-01-31T19:05:04.067Z",
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 5,
+      "duration": 34439,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1769886673831",
+      "timestamp": "2026-01-31T19:11:13.831Z",
+      "total": 22,
+      "passed": 13,
+      "failed": 9,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 10,
+      "duration": 100358,
+      "passRate": 59
+    },
+    {
+      "runId": "run-1769886913627",
+      "timestamp": "2026-01-31T19:15:13.627Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 4,
+      "slow": 0,
+      "duration": 35613,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1769887623861",
+      "timestamp": "2026-01-31T19:27:03.861Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 4,
+      "slow": 0,
+      "duration": 35427,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1769887760545",
+      "timestamp": "2026-01-31T19:29:20.545Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 34550,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1769888031918",
+      "timestamp": "2026-01-31T19:33:51.918Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 3,
+      "duration": 51079,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1769888190273",
+      "timestamp": "2026-01-31T19:36:30.273Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 35652,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1770131991370",
+      "timestamp": "2026-02-03T15:19:51.370Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 2,
+      "duration": 41060,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1770132102838",
+      "timestamp": "2026-02-03T15:21:42.838Z",
+      "total": 21,
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 3,
+      "duration": 34798,
+      "passRate": 100
+    }
+  ],
+  "runFiles": {
+    "run-1769886019217": "./history-runs/run-1769886019217.json",
+    "run-1769886304067": "./history-runs/run-1769886304067.json",
+    "run-1769886673831": "./history-runs/run-1769886673831.json",
+    "run-1769886913627": "./history-runs/run-1769886913627.json",
+    "run-1769887623861": "./history-runs/run-1769887623861.json",
+    "run-1769887760545": "./history-runs/run-1769887760545.json",
+    "run-1769888031918": "./history-runs/run-1769888031918.json",
+    "run-1769888190273": "./history-runs/run-1769888190273.json",
+    "run-1770131991370": "./history-runs/run-1770131991370.json",
+    "run-1770132102838": "./history-runs/run-1770132102838.json"
+  }
+}
